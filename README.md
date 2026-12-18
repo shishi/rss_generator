@@ -107,13 +107,13 @@ Ruby の依存定義を変更したときは、次のコマンドで `Gemfile.lo
 `gemset.nix` の生成・管理は不要です。
 
 ```bash
-nix shell --inputs-from . nixpkgs#bundler nixpkgs#ruby_3_3 -c bundle lock --add-checksums
+nix shell --inputs-from . nixpkgs#bundler nixpkgs#ruby_3_4 -c bundle lock --add-checksums
 ```
 
 既存 gem のバージョンを更新する場合は、次のコマンドを使います。
 
 ```bash
-nix shell --inputs-from . nixpkgs#bundler nixpkgs#ruby_3_3 -c bundle lock --update --add-checksums
+nix shell --inputs-from . nixpkgs#bundler nixpkgs#ruby_3_4 -c bundle lock --update --add-checksums
 ```
 特定の gem だけなら、`--update playwright-ruby-client` のように名前を指定します。
 

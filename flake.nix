@@ -25,7 +25,7 @@
         gems = packnix-bundler.lib.buildBundlerApp {
           inherit pkgs;
           name = "rss-generator-gems";
-          ruby = pkgs.ruby_3_3;
+          ruby = pkgs.ruby_3_4;
           gemdir = ./.;
         };
 
@@ -129,7 +129,7 @@
             echo "Chromium: $(chromium --version 2>/dev/null || echo 'available')"
             echo ""
             echo "Gems are managed by Nix from Gemfile.lock checksums"
-            echo "To update gems: nix shell --inputs-from . nixpkgs#bundler nixpkgs#ruby_3_3 -c bundle lock --update --add-checksums"
+            echo "To update gems: nix shell --inputs-from . nixpkgs#bundler nixpkgs#ruby_3_4 -c bundle lock --update --add-checksums"
             echo ""
             echo "Commands:"
             echo "  nix run .#generate  - Generate RSS feeds"
