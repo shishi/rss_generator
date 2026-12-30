@@ -9,8 +9,8 @@ GEM
     mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1209)
-    playwright-ruby-client (1.65.1)
+    mime-types-data (3.2026.1229)
+    playwright-ruby-client (1.65.2)
       base64
       concurrent-ruby (>= 1.1.6)
       mime-types (>= 3.0)
@@ -44,8 +44,8 @@ CHECKSUMS
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
   mime-types (3.7.1) sha256=9b985a987dc09f3ff2c6ad9ca61a8f4eea7b75ff33c55c101ae7251198590064
-  mime-types-data (3.2026.1209) sha256=40ba9727de74e5b7dea1495b0810f45fc7efde87dd22aeb57062a2aa5d3d8185
-  playwright-ruby-client (1.65.1) sha256=d9fff90797816330df4f9afe2a248cdf935cff995b61a19e80d7d45aefc86833
+  mime-types-data (3.2026.1229) sha256=204e13d7165c323ffdf34427c9bdc46ff645c3901a7b1d3093353d77b8b3538c
+  playwright-ruby-client (1.65.2) sha256=b45e547874b83f8cb0c9a90575148bdd5866f0fbb2470cdd83178dbd841e29b4
   rspec (3.13.2) sha256=206284a08ad798e61f86d7ca3e376718d52c0bc944626b2349266f239f820587
   rspec-core (3.13.7) sha256=c64ff16d9788119805cbc6a3f4b6d87cc22417c2d25976a3330de136896b5469
   rspec-expectations (3.13.6) sha256=bf538ca6d367ff5b0d85a87fdb5c0c6038f2cd1308a0eeba07476caa02d22f35
